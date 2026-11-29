@@ -437,34 +437,39 @@ h1.hero-title span {
   
 }
 
-    .transformation-controls {
+ .transformation-controls {
     display: flex;
     justify-content: center;
-    gap: 15px;
-    margin-top: 20px;
+    gap: 16px;
+    margin-top: 25px;
 }
 
 .transformation-controls button {
-    background: #4CAF50;
-    color: white;
-    border: none;
+    background: transparent;
+    color: #4CAF50;
+    border: 2px solid #4CAF50;
     padding: 12px 24px;
-    border-radius: 8px;
-    font-size: 1rem;
+    border-radius: 50px;
+    font-size: 0.95rem;
     font-weight: 600;
     cursor: pointer;
     transition: all 0.3s ease;
 }
 
 .transformation-controls button:hover {
-    background: #3f9142;
+    background: #4CAF50;
+    color: white;
     transform: translateY(-2px);
+    box-shadow: 0 6px 20px rgba(76, 175, 80, 0.3);
 }
 
 .transformation-controls button:active {
     transform: translateY(0);
 }
 
+.transformation-controls button:focus {
+    outline: none;
+}
 
     
     
