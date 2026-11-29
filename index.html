@@ -858,7 +858,10 @@ function prevTransformation() {
   current = (current - 1 + transformations.length) % transformations.length;
   updateTransformation();
 }
-
+  
+setInterval(() => {
+    nextTransformation();
+}, 7000);
   
   const testimonials = document.querySelectorAll('.testimonial');
   let currentIndex = 0;
