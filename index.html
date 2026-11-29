@@ -744,18 +744,6 @@ footer .social-icon:hover {
 
     <button onclick="prevTransformation()">◀ Previous</button>
     <button onclick="nextTransformation()">Next ▶</button>
-
-</div>
-
-        <input
-            type="range"
-            min="0"
-            max="100"
-            value="50"
-            class="slider">
-
-        <div class="slider-line"></div>
-
     </div>
 
 </section>
@@ -787,17 +775,41 @@ He has also been a great help in keeping me motivated and focused on my workout 
 </section>
 
 <script>
+const transformations = [
+  {
+    before: "images/PXL_20210303_2353186913.jpg",
+    after: "images/dan-after.jpg",
+    name: "Daniel",
+    text: "Lost 70 lbs of fat, gained significant muscle mass and strength. Feels happy, healthy & confident."
+  },
 
-const slider = document.querySelector(".slider");
-const beforeContainer = document.querySelector(".before-container");
-const sliderLine = document.querySelector(".slider-line");
+  {
+    before: "images/Andrei-before.jpg",
+    after: "images/Andrei-after.jpg",
+    name: "Andrei",
+    text: "Gained lean muscle, increased strength and improved energy levels."
+  }
+];
 
-slider.addEventListener("input", () => {
+let current = 0;
 
-    beforeContainer.style.width = slider.value + "%";
-    sliderLine.style.left = slider.value + "%";
+function updateTransformation() {
+  document.getElementById("beforeImg").src = transformations[current].before;
+  document.getElementById("afterImg").src = transformations[current].after;
+  document.getElementById("clientName").textContent = transformations[current].name;
+  document.getElementById("clientText").textContent = transformations[current].text;
+}
 
-});
+function nextTransformation() {
+  current = (current + 1) % transformations.length;
+  updateTransformation();
+}
+
+function prevTransformation() {
+  current = (current - 1 + transformations.length) % transformations.length;
+  updateTransformation();
+}
+
   
   const testimonials = document.querySelectorAll('.testimonial');
   let currentIndex = 0;
