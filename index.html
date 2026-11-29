@@ -387,13 +387,28 @@ h1.hero-title span {
 
 .transformation-btn {
     display: inline-block;
-    background-color: #4CAF50;
-    color: white !important;
-    padding: 14px 28px;
-    border-radius: 8px;
+    background: transparent;
+    color: #4CAF50 !important;
+    border: 2px solid #4CAF50;
+    padding: 12px 24px;
+    border-radius: 50px;
+    font-size: 0.95rem;
+    font-weight: 600;
     text-decoration: none;
-    font-weight: bold;
+    transition: all 0.3s ease;
 }
+
+.transformation-btn:hover {
+    background: #4CAF50;
+    color: white !important;
+    transform: translateY(-2px);
+    box-shadow: 0 6px 20px rgba(76, 175, 80, 0.3);
+}
+
+.transformation-btn:active {
+    transform: translateY(0);
+}
+
     
 .transformation-text {
     text-align: center;
