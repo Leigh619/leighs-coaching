@@ -378,84 +378,28 @@ h1.hero-title span {
 /* ------------------------------
    TESTIMONIALS
 ------------------------------ */
-
-    .transformation-section {
-    display: grid;
-    grid-template-columns: 1fr 1.2fr;
-    gap: 60px;
-    align-items: center;
-    padding: 80px 5%;
+.transformation-viewer {
+    text-align: center;
+    max-width: 1000px;
+    margin: 0 auto;
 }
 
-.transformation-text h2 {
-    font-size: 3rem;
-    margin-bottom: 20px;
+.images {
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+    margin: 20px 0;
+    flex-wrap: wrap;
 }
 
-.transformation-text p {
-    line-height: 1.8;
-    margin-bottom: 30px;
-}
-
-.subtitle {
-    display: inline-block;
-    color: #ff304f;
-    text-transform: uppercase;
-    letter-spacing: 3px;
-    margin-bottom: 15px;
-}
-
-.transformation-btn {
-    display: inline-block;
-    background: #ff304f;
-    color: white;
-    padding: 14px 28px;
-    border-radius: 6px;
-    text-decoration: none;
-}
-
-.comparison-container {
-    position: relative;
-    overflow: hidden;
-    border-radius: 20px;
-}
-
-.comparison-container img {
-    width: 100%;
-    display: block;
-}
-
-.before-container {
-    position: absolute;
-    top: 0;
-    left: 0;
-    width: 50%;
-    overflow: hidden;
-    height: 100%;
-}
-
-.before-image {
-    width: 100%;
-    height: 100%;
+.images img {
+    width: 45%;
+    max-width: 350px;
+    height: 450px;
     object-fit: cover;
+    border-radius: 12px;
 }
-
-.slider {
-    position: absolute;
-    inset: 0;
-    opacity: 0;
-    cursor: ew-resize;
-}
-
-.slider-line {
-    position: absolute;
-    top: 0;
-    left: 50%;
-    width: 3px;
-    height: 100%;
-    background: white;
-    pointer-events: none;
-}
+  
 
 @media (max-width: 900px) {
 
