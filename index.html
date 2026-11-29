@@ -424,10 +424,22 @@ h1.hero-title span {
 }
     
 
-@media (max-width: 900px) {
+      @media (max-width: 900px) {
 
     .transformation-section {
         grid-template-columns: 1fr;
+    }
+
+    .images {
+        flex-direction: column;
+        align-items: center;
+    }
+
+    .images img {
+        width: 90%;
+        max-width: 400px;
+        height: auto;
+        object-fit: contain;
     }
   
 }
