@@ -599,46 +599,38 @@ footer .social-icon:hover {
     padding: 0.5rem 0.5rem;
   }
 
-  /* TWO-COLUMN CHECKMARK SECTION */
-#services .checkmark-columns {
-  display: flex;
-  justify-content: center;
-  align-items: flex-start;
-  gap: 4rem; /* more space between columns */
-  flex-wrap: wrap; /* keeps layout responsive */
-  margin-top: 2rem;
-}
+  #services .checkmark-columns {
+    display: flex;
+    justify-content: center;
+    align-items: flex-start;
+    gap: 0.75rem;
+    flex-wrap: nowrap;
+  }
 
-/* Remove default bullets */
-#services .checkmark-columns ul {
-  list-style: none;
-  padding: 0;
-  margin: 0;
-  width: 320px; /* keeps columns consistent and prevents collapsing */
-  text-align: left;
-}
+  #services .checkmark-columns ul {
+    width: 50%;
+    text-align: left;
+  }
 
-/* Checkmark styling */
-#services .checkmark-columns li {
-  position: relative;
-  padding-left: 2rem;
-  margin-bottom: 1.6rem; /* increased spacing between bullets */
-  font-size: 18px;
-  line-height: 1.7; /* more breathing room inside each bullet */
-  color: #fff;
-}
+  #services .checkmark-columns li {
+    position: relative;
+    padding-left: 1.4rem;
+    margin-bottom: 1rem;
+    font-size: 14px;
+    line-height: 1.4;
+    color: #fff;
+  }
 
-/* Green checkmark icon */
-#services .checkmark-columns li::before {
-  content: "✔";
-  position: absolute;
-  left: 0;
-  top: 0.2rem;
-  color: #4CAF50;
-  font-weight: bold;
-  font-size: 20px;
+  #services .checkmark-columns li::before {
+    content: "✔";
+    position: absolute;
+    left: 0;
+    top: 0;
+    color: #4CAF50;
+    font-weight: bold;
+    font-size: 16px;
+  }
 }
-
 
 
 
