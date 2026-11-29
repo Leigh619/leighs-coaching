@@ -379,6 +379,93 @@ h1.hero-title span {
    TESTIMONIALS
 ------------------------------ */
 
+#transformation
+    .transformation-section {
+    display: grid;
+    grid-template-columns: 1fr 1.2fr;
+    gap: 60px;
+    align-items: center;
+    padding: 80px 5%;
+}
+
+.transformation-text h2 {
+    font-size: 3rem;
+    margin-bottom: 20px;
+}
+
+.transformation-text p {
+    line-height: 1.8;
+    margin-bottom: 30px;
+}
+
+.subtitle {
+    display: inline-block;
+    color: #ff304f;
+    text-transform: uppercase;
+    letter-spacing: 3px;
+    margin-bottom: 15px;
+}
+
+.transformation-btn {
+    display: inline-block;
+    background: #ff304f;
+    color: white;
+    padding: 14px 28px;
+    border-radius: 6px;
+    text-decoration: none;
+}
+
+.comparison-container {
+    position: relative;
+    overflow: hidden;
+    border-radius: 20px;
+}
+
+.comparison-container img {
+    width: 100%;
+    display: block;
+}
+
+.before-container {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 50%;
+    overflow: hidden;
+    height: 100%;
+}
+
+.before-image {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+.slider {
+    position: absolute;
+    inset: 0;
+    opacity: 0;
+    cursor: ew-resize;
+}
+
+.slider-line {
+    position: absolute;
+    top: 0;
+    left: 50%;
+    width: 3px;
+    height: 100%;
+    background: white;
+    pointer-events: none;
+}
+
+@media (max-width: 900px) {
+
+    .transformation-section {
+        grid-template-columns: 1fr;
+    }
+
+}
+    
 #testimonials {
   padding: 2rem 1rem;
 }
@@ -690,6 +777,7 @@ footer .social-icon:hover {
 </div>
 </section>
   
+  
 <div class="testimonial-slider">
   <div class="testimonial active">
    <p>"After a long period of struggle, I reached out to Leigh and BSF fitness for coaching. I needed a person to really get down and look at my journey from another perspective, which Leigh did wonderfully. Through this I was able to see the miscalculations in how I was approaching my diet and training. I was also provided with feedback that made total sense for my situation, everything was logical and science based. Very helpful and worth it. Would recommend. "</p>
@@ -715,6 +803,19 @@ He has also been a great help in keeping me motivated and focused on my workout 
 </section>
 
 <script>
+  
+ ***transforamtion***
+const slider = document.querySelector(".slider");
+const beforeContainer = document.querySelector(".before-container");
+const sliderLine = document.querySelector(".slider-line");
+
+slider.addEventListener("input", () => {
+
+    beforeContainer.style.width = slider.value + "%";
+    sliderLine.style.left = slider.value + "%";
+
+});
+  
   const testimonials = document.querySelectorAll('.testimonial');
   let currentIndex = 0;
 
