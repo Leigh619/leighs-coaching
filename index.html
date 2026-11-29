@@ -436,6 +436,37 @@ h1.hero-title span {
     }
   
 }
+
+    .transformation-controls {
+    display: flex;
+    justify-content: center;
+    gap: 15px;
+    margin-top: 20px;
+}
+
+.transformation-controls button {
+    background: #4CAF50;
+    color: white;
+    border: none;
+    padding: 12px 24px;
+    border-radius: 8px;
+    font-size: 1rem;
+    font-weight: 600;
+    cursor: pointer;
+    transition: all 0.3s ease;
+}
+
+.transformation-controls button:hover {
+    background: #3f9142;
+    transform: translateY(-2px);
+}
+
+.transformation-controls button:active {
+    transform: translateY(0);
+}
+
+
+    
     
 #testimonials {
   padding: 2rem 1rem;
@@ -747,9 +778,10 @@ footer .social-icon:hover {
         Lost 70 lbs of fat, gained significant muscle mass and strength. Feels happy, healthy & confident. 
     </p>
 
+    <div class="transformation-controls">
     <button onclick="prevTransformation()">◀ Previous</button>
     <button onclick="nextTransformation()">Next ▶</button>
-    </div>
+</div>
 
 </section>
 
